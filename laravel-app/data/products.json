@@ -1,0 +1,7 @@
+[
+  {"id":1,"title":"Leather Wallet","price":"$39","image":"wallet.jpg","categories":["accessories"]},
+  {"id":2,"title":"Canvas Tote Bag","price":"$29","image":"tote.jpg","categories":["accessories"]},
+  {"id":3,"title":"Wireless Charger","price":"$49","image":"charger.jpg","categories":["accessories","electronics"]},
+  {"id":4,"title":"Smart Watch Strap","price":"$19","image":"strap.jpg","categories":["accessories","wearables"]},
+  {"id":5,"title":"Noise-isolating Earbuds","price":"$99","image":"earbuds.jpg","categories":["electronics"]}
+]

@@ -1,0 +1,48 @@
+:root{
+  --accent:#ff6b6b;
+  --muted:#6b6b6b;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;margin:0;color:#111;line-height:1.4}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(90deg,#fff, #f8f9fa);box-shadow:0 2px 6px rgba(6,6,6,.05);position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;gap:1rem}
+.logo{font-weight:700;color:#111;text-decoration:none}
+.logo .accent{color:var(--accent)}
+.main-nav{margin-left:auto;display:flex;gap:1rem}
+.main-nav a{color:#333;text-decoration:none}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;background:#fff;border:1px solid #ddd;color:#111;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;border-color:transparent}
+
+.hero{padding:2rem 0}
+.splide__list{display:flex;gap:1rem;overflow:auto;padding:1rem 0;scroll-snap-type:x mandatory}
+.splide__slide{min-width:80%;height:320px;border-radius:12px;background-size:cover;background-position:center;color:#fff;display:flex;align-items:flex-end;padding:1.5rem;scroll-snap-align:center;position:relative}
+.slide-inner{backdrop-filter:blur(6px);background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.35));padding:1rem;border-radius:8px}
+.slide-inner h2{margin:0 0 .25rem}
+
+.promo{padding:2rem 0;background:linear-gradient(90deg,#111,#222);color:#fff}
+.promo .promo-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+
+.product-section{padding:2rem 0}
+.product-grid{display:flex;gap:1rem;overflow:auto;padding-bottom:1rem;scroll-snap-type:x mandatory}
+.product-card{min-width:220px;background:#fff;border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,.06);scroll-snap-align:start}
+.product-card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.product-title{font-size:1rem;margin:.5rem 0}
+.price{color:var(--muted)}
+
+.newsletter{padding:2rem 0;background:#fafafa}
+.newsletter form{display:flex;gap:.5rem}
+.newsletter input[type="email"]{flex:1;padding:.6rem;border-radius:8px;border:1px solid #ddd}
+
+/* footer */
+.site-footer{padding:1rem 0;background:#fff;border-top:1px solid #eee}
+
+/* responsive */
+@media (min-width:900px){
+  .splide__slide{min-width:45%;height:420px}
+  .product-grid{gap:1.5rem}
+}
+
+/* accessibility focus */
+a:focus,button:focus,input:focus{outline:3px solid rgba(255,107,107,.2);outline-offset:2px}
